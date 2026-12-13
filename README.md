@@ -228,3 +228,11 @@ Code: MIT. Written content: CC BY 4.0. Share it, remix it, just credit [@51bodil
 <sub>Made by <a href="https://x.com/51bodila">@51bodila</a> · learn the maths at <a href="https://hft.md">hft.md</a> · educational only, not financial advice</sub>
 
 </div>
+
+---
+
+## Personal Trading Indicator Library
+
+A curated cross-repository index maintained in this fork. It links Gold/XAUUSD, Crypto, ICT/SMC, and AI/Quant research assets without merging or duplicating source code.
+
+**[Open Master Trading Indicator Library](MASTER_TRADING_INDICATOR_LIBRARY/README.md)**
