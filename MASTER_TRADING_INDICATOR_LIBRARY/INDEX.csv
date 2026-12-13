@@ -1,0 +1,16 @@
+asset_class,category,repository,platform,source_path,resource_type,status
+Gold/XAUUSD,Market Structure,https://github.com/nurscript-id/EA_SCALPER_XAUUSD,MQL5,MQL5/Indicators/Market-Structure/SMC_Visual.mq5,Indicator,Present
+Gold/XAUUSD,Order Flow,https://github.com/nurscript-id/EA_SCALPER_XAUUSD,MQL5,MQL5/Indicators/Order-Flow/Footprint_CVD.mq5,Indicator,Present
+Gold/XAUUSD,Order Flow,https://github.com/nurscript-id/EA_SCALPER_XAUUSD,MQL5,MQL5/Indicators/Order-Flow/Footprint_Delta.mq5,Indicator,Present
+Gold/XAUUSD,Order Flow,https://github.com/nurscript-id/EA_SCALPER_XAUUSD,MQL5,MQL5/Indicators/Order-Flow/Footprint_POC.mq5,Indicator,Present
+Gold/XAUUSD,Order Flow,https://github.com/nurscript-id/EA_SCALPER_XAUUSD,MQL5,MQL5/Indicators/Order-Flow/UCluster.mq5,Indicator,Present
+Gold/XAUUSD,Dashboard,https://github.com/nurscript-id/EA_SCALPER_XAUUSD,MQL5,MQL5/Indicators/Dashboards/EA_Dashboard.mq5,Indicator,Present
+Gold/XAUUSD,Dashboard,https://github.com/nurscript-id/EA_SCALPER_XAUUSD,MQL5,MQL5/Indicators/Dashboards/TradingDashboard.mq5,Indicator,Present
+Gold/XAUUSD,ICT/SMC,https://github.com/nurscript-id/ICT_indicator,MQL5,08_FINAL_PACKAGE/ICT_Assistant_Canonical_v0_1/ICT_Assistant_Canonical_v0_1.mq5,Indicator/Assistant,Present
+Gold/XAUUSD,Price Action,https://github.com/nurscript-id/engulfing-zone-ea,MQL5,MQL5/Experts/PriceAction_EngulfingZone_EA.mq5,Expert Advisor,Present
+Gold/XAUUSD,Framework,https://github.com/nurscript-id/AI-Assistant-XAUUSD-MT5,MQL5,mql5/Indicators/,Scaffold,Empty placeholder at audit
+Crypto,BTC/Altcoin Trend,https://github.com/nurscript-id/tradingview-btc-trend-altcoins-behavior-indicator,Pine Script,script.pine,Indicator,Present
+Crypto,Strategy Research,https://github.com/nurscript-id/awesome-chatgpt-trading,Markdown,strategies/crypto/,Research documents,Present
+Crypto,Strategy Research,https://github.com/nurscript-id/awesome-grokbot-trading,Markdown,strategies/crypto/,Research documents,Present
+Crypto,Pine Template,https://github.com/nurscript-id/awesome-chatgpt-trading,Pine Script,desk/openai_tradingagents/pine_template.pine,Template,Present
+Quant/AI,Agentic Skills,https://github.com/nurscript-id/JaneStreet-Agentic-Skills,Markdown/Python,skills/ and evals/,Agent Skills and Evaluation,Present
